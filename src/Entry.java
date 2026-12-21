@@ -30,7 +30,7 @@ public class Entry {
     }
 
     public void setTitle(String title) {
-        this.title = title;
+        this.title = this.title;
     }
 
     public void setBody(String body) {
